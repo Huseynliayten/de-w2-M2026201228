@@ -87,5 +87,5 @@ record_step("Merge: müştərisi tapılmayan sifarişlərin silinməsi", b, len(
 
 log_df = pd.DataFrame(log_rows)
 log_df.to_csv("cleaning_log.csv", index=False, encoding="utf-8")
-clean_df.to_parquet("clean_merged.parquet", index=False)
+clean_df.to_csv("clean_merged.csv", index=False, encoding="utf-8")
 print("\ncleaning_log.csv və clean_merged.parquet yaradıldı.")
