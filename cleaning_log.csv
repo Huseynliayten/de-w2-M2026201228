@@ -1,0 +1,9 @@
+addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
+Customers: dublikatların silinməsi,2259,2228,31,Eyni customer_id ilə təkrar müştəri sətirləri silindi
+Customers: format və bayraq standartlaşdırılması,2228,2228,0,"Şəhər adları NFC+map ilə birləşdirildi, telefon rəqəmlərə salındı, email_missing bayrağı əlavə edildi"
+Orders: dublikatların silinməsi,61598,61228,370,Eyni order_id ilə təkrar yüklənmiş sifariş sətirləri silindi
+Orders: boş məbləğlərin silinməsi,61228,61050,178,Məbləği N/A (NaN) olan sifarişlər gəlir hesablamasının dəqiqliyi üçün silindi
+Orders: mənfi və sıfır məbləğlərin silinməsi,61050,60755,295,Mənfi məbləğli (qaytarma/xəta) sətirlər silindi
+Orders: status və gələcək tarixlərin (2027) təmizlənməsi,60755,60622,133,"Status kiçik hərfə salındı, 2026-dan sonrakı (15.03.2027) gələcək tarixli sətirlər silindi"
+Orders: IQR outlier-lərin bayraqlanması,60622,60622,0,"3825 ədəd yuxarı outlier (>113.99) silinmədi, is_outlier=True bayrağı ilə saxlanıldı"
+Merge: müştərisi tapılmayan sifarişlərin silinməsi,60622,59776,846,customers cədvəlində qarşılığı olmayan 846 sifariş silindi

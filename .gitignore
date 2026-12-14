@@ -1,5 +1,6 @@
 ﻿*.csv
 !cleaning_log.csv
 *.jsonl
+*.parquet
 .venv/
 __pycache__/
